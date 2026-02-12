@@ -24,3 +24,16 @@ Unified Model Fix — Since LTX-2 is a joint audio-video model, LoRAs often acci
 Mix & Match — Use the visual style of a "gritty film" LoRA while keeping the high-fidelity, clean bird chirps or ambient sounds of the base model.
 
 Seamless Integration — A drop-in replacement for the standard LoRA loader in your LTX-2 workflows.
+
+
+📥 Installation Guide
+To install LTX-2 Visual-Only LoRA Loader, follow these steps:
+
+Method 1: Git Clone (Recommended)
+Open a terminal or command prompt in your ComfyUI/custom_nodes/ folder.
+
+Run the following command:
+
+Bash
+git clone https://github.com/seanhan19911990-source/ComfyUI-LTX2-Visual-LoRA.git
+Restart ComfyUI.
