@@ -34,6 +34,7 @@ Open a terminal or command prompt in your ComfyUI/custom_nodes/ folder.
 
 Run the following command:
 
-Bash
+
 git clone https://github.com/seanhan19911990-source/ComfyUI-LTX2-Visual-LoRA.git
+
 Restart ComfyUI.
