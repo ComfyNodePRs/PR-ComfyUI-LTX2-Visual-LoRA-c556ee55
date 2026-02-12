@@ -1,5 +1,6 @@
 # ComfyUI-LTX2-Visual-LoRA
 A ComfyUI custom node that filters LTX-2 LoRAs to strip out audio-weight interference, ensuring clean, high-fidelity sound while maintaining visual fine-tuning.
+<img width="506" height="239" alt="image" src="https://github.com/user-attachments/assets/ca3e14e5-ba1a-4469-b126-28f0102d76b3" />
 
 
 🚀 LTX-2 Visual-Only LoRA Loader
